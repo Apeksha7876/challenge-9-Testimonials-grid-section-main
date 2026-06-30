@@ -1,0 +1,148 @@
+ body{
+      font-family: "Barlow Semi Condensed", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 100px;
+      background-color:hsl(214, 17%, 92%);
+    }
+    .main-container{
+      display:grid;
+      grid-template-columns: repeat(4,1fr);
+      grid-template-rows:auto auto;
+      grid-template-areas:
+      "Denial Denial jonathan kira"
+      "jenette  patrick patrick kira";
+      gap:20px;
+      width: 100%;
+      max-width: 1110px;
+
+    }
+    .main-container>div{
+      border-radius: 10px;
+       padding: 20px 25px;
+       box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.155);
+      
+    }
+    .Denial{
+      grid-area: Denial;
+      background-color: hsl(263, 55%, 52%);
+      position: relative;
+     
+
+    }
+    .bg{
+      position: absolute;
+      top:0px;
+      right: 50px;
+      width: 100px;
+      height:auto;
+       z-index: 1;
+      
+
+    }
+    .profile,
+    .Denial h2,
+    .Denial p{
+        position: relative;
+        z-index: 2;
+    }
+    .jonathan{
+      grid-area:jonathan;
+      background-color: hsl(217, 19%, 35%);
+
+    }
+    .kira{
+      grid-area:kira;
+      background-color:  hsl(0, 0%, 100%);
+      
+    }
+    .jenette{
+     grid-area: jenette;
+     background-color:  hsl(0, 0%, 100%);
+    }
+    .patrick{
+      grid-area: patrick;
+      background-color: hsl(219, 29%, 14%);
+      
+    }
+    .profile{
+      display:flex ;
+      gap: 20px;
+      align-items: center;
+    
+      
+    }
+    .content{
+      line-height: .5;
+    }
+    .profile img{
+       width: 30px;
+       height: 30px;
+       border-radius: 100%;
+       
+    }
+    .deni{
+      border:hsl(260, 100%, 95%) 2px solid; 
+    }
+    .jona{
+      border:hsl(0, 0%, 81%) solid 2px;
+    }
+    .ira{
+      border:hsl(214, 17%, 92%)solid 2px;
+    }
+    .jen{
+      border: hsl(214, 17%, 92%) solid 2px;
+    }
+    .pat{
+      border: hsl(263, 55%, 52%) solid 2px;
+    }
+
+      .Denial , .jonathan,.patrick{
+      
+        color: white;
+      }
+    .kira ,.jenette {
+      color:hsl(224, 10%, 45%);
+      font-size: 13px;
+    }
+  
+    .name{
+    font-size: 13px;
+}
+
+.degree{
+    font-size: 12px;
+    /* opacity: 0.5; */
+    /* font-weight: 500; */
+}
+
+h2{
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+p{
+    font-size: 13px;
+    line-height: 1.4;
+    opacity: 0.7;
+}
+.content h4,
+.content p{
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+@media (max-width:768px){
+    .main-container{
+        grid-template-columns:1fr;
+        grid-template-areas:
+        "Denial"
+        "jonathan"
+        "jenette"
+        "patrick"
+        "kira";
+    }
+}
